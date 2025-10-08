@@ -1,0 +1,1 @@
+ alert("Xin chao day la 1 thong bao tu js");
